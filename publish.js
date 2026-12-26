@@ -40,9 +40,9 @@ var JumpPage="";
 
 var newestUrls = [
     'https://huangguoju.com',
-	'https://2fdc.flwdlxrmn.cc',
-	'https://12fc.ajtvkkexf.cc',
-    'https://520fvs.ieglwgxf.cc'
+	'https://773c.yzbvtxely.cc',
+	'https://c5cf8.llxuyfqtr.cc',
+    'https://c014.vwsnkdyom.cc'
 ];
 
 var otherUrls = [
